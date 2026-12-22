@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://everflo.app/</loc></url>
-  <url><loc>https://everflo.app/en/</loc></url>
-  <url><loc>https://everflo.app/zh/</loc></url>
-  <url><loc>https://everflo.app/ja/</loc></url>
+  <url><loc>https://everflo.app/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/en/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/zh/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/ja/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/ev-charging-304-industrial-park/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/ev-truck-bus-charging/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/route-304-ev-charging/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/fleet-charging/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/en/fleet-charging/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/zh/fleet-charging/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://everflo.app/ja/fleet-charging/</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>

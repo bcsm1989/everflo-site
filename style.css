@@ -124,3 +124,27 @@ h2.lg{font-size:clamp(36px,5vw,64px)}
 .logo img{height:27px;width:auto}
 .logo.sm img{height:20px}
 @media(max-width:900px){.bar{padding-top:12px;padding-bottom:12px}}
+.phero{padding-top:56px;padding-bottom:8px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.phero h1{font-size:clamp(40px,6vw,80px);line-height:1.16;padding-bottom:.06em}
+.crumb{display:flex;flex-wrap:wrap;gap:10px;font-size:14px;color:#6E6E73}
+.crumb a{color:#424245}
+.pband{margin-top:40px}
+.art{max-width:824px;margin:0 auto;padding:72px 32px 40px;display:flex;flex-direction:column;gap:52px}
+.art h2,.relwrap h2{font-size:clamp(26px,3vw,36px);line-height:1.3;letter-spacing:-.02em}
+.art p,.art li{font-size:18px;line-height:1.75;color:#424245}
+.art p{margin:14px 0 0}
+.art ul,.art ol{margin:14px 0 0;padding-left:24px}
+.art li+li{margin-top:8px}
+.art strong{color:#1D1D1F;font-weight:600}
+.art .formula{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:20px 24px;color:#1D1D1F;font-weight:500}
+.faq details{border-bottom:1px solid rgba(0,0,0,.1)}
+.faq details:first-of-type{margin-top:12px}
+.faq summary{cursor:pointer;padding:18px 0;font-size:18px;line-height:1.5;font-weight:500}
+.faq details p{margin:0 0 20px}
+.relwrap{padding-top:40px;padding-bottom:110px}
+.relwrap .grid3{margin-top:24px}
+.rel{padding:28px;display:flex;flex-direction:column;gap:12px;text-decoration:none}
+.rel h3{margin:0;font-size:22px;line-height:1.35;font-weight:600;letter-spacing:-.01em}
+.rel p{margin:auto 0 0;font-size:15px;color:#3A5FA8}
+.g4{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+@media (max-width:720px){.art{padding:52px 20px 32px;gap:44px}.phero{padding-top:36px}}
