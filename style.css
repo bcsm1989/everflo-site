@@ -148,3 +148,5 @@ h2.lg{font-size:clamp(36px,5vw,64px)}
 .rel p{margin:auto 0 0;font-size:15px;color:#3A5FA8}
 .g4{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 @media (max-width:720px){.art{padding:52px 20px 32px;gap:44px}.phero{padding-top:36px}}
+
+@media (max-width:720px){.pimg{flex:1 1 100%;min-height:0;aspect-ratio:16/9}.pimg:after{background:linear-gradient(180deg,rgba(255,255,255,0) 82%,#fff)}}
