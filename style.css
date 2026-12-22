@@ -150,3 +150,6 @@ h2.lg{font-size:clamp(36px,5vw,64px)}
 @media (max-width:720px){.art{padding:52px 20px 32px;gap:44px}.phero{padding-top:36px}}
 
 @media (max-width:720px){.pimg{flex:1 1 100%;min-height:0;aspect-ratio:16/9}.pimg:after{background:linear-gradient(180deg,rgba(255,255,255,0) 82%,#fff)}}
+
+.hero{min-height:620px}.heroin{padding-top:80px;padding-bottom:64px}.heroband{margin:0 auto 40px}
+@media (max-width:720px){.hero{min-height:0}.heroin{padding-top:56px;padding-bottom:44px}.heroband{margin-bottom:32px}}
