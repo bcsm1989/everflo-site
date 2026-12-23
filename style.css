@@ -38,7 +38,7 @@ img{max-width:100%;height:auto;display:block}
 .dot{width:7px;height:7px;border-radius:50%;background:#5480D6;display:inline-block;animation:pulse 2.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
 .eyebrow{font-family:'Sora','IBM Plex Sans Thai',sans-serif;font-size:13px;letter-spacing:.28em;color:#424245}
-h1{margin:0;font-size:clamp(46px,8vw,112px);line-height:1.06;font-weight:600;letter-spacing:-.03em;white-space:pre-line;background:linear-gradient(180deg,#1D1D1F 35%,#4A5D78);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{margin:0 0 -.16em;padding-bottom:.16em;font-size:clamp(46px,8vw,112px);line-height:1.06;font-weight:600;letter-spacing:-.03em;white-space:pre-line;background:linear-gradient(180deg,#1D1D1F 35%,#4A5D78);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{margin:0;font-size:clamp(18px,1.8vw,23px);line-height:1.6;color:#424245;max-width:720px}
 .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 .chips{list-style:none;margin:0 auto;padding-bottom:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
@@ -125,7 +125,7 @@ h2.lg{font-size:clamp(36px,5vw,64px)}
 .logo.sm img{height:20px}
 @media(max-width:900px){.bar{padding-top:12px;padding-bottom:12px}}
 .phero{padding-top:56px;padding-bottom:8px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
-.phero h1{font-size:clamp(40px,6vw,80px);line-height:1.16;padding-bottom:.06em}
+.phero h1{font-size:clamp(40px,6vw,80px);line-height:1.16;margin-bottom:-.1em;padding-bottom:.16em}
 .crumb{display:flex;flex-wrap:wrap;gap:10px;font-size:14px;color:#6E6E73}
 .crumb a{color:#424245}
 .pband{margin-top:40px}
