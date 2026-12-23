@@ -153,3 +153,4 @@ h2.lg{font-size:clamp(36px,5vw,64px)}
 
 .hero{min-height:620px}.heroin{padding-top:80px;padding-bottom:64px}.heroband{margin:0 auto 40px}
 @media (max-width:720px){.hero{min-height:0}.heroin{padding-top:56px;padding-bottom:44px}.heroband{margin-bottom:32px}}
+.mapfig{flex:1 1 100%;margin:0}.mapfig img{display:block;width:100%;height:auto}
