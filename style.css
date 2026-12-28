@@ -192,3 +192,31 @@ h1{background:none;color:#212222;-webkit-text-fill-color:currentColor}
 .foot :focus-visible{outline-color:#fff}
 @media (max-width:1280px){.power{margin-left:32px;margin-right:32px}}
 @media (max-width:720px){.power{margin-left:20px;margin-right:20px;padding:40px 24px}.pimg:after{background:linear-gradient(180deg,rgba(233,234,238,0) 82%,#E9EAEE)}.motif{inset:0 0 0 12%}.foot .tagline{font-size:18px}}
+
+/* หน้าย่อยให้เข้าชุดกับหน้าแรกแบบ A (home.css) · 28 ธ.ค. 2569 */
+.page{font-size:17px;overflow-x:clip}
+.top{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom-color:#2122220c}
+.top .bar{min-height:84px;max-width:1800px;padding-left:clamp(24px,6.25vw,112px);padding-right:clamp(24px,6.25vw,112px)}
+.logo img{height:33px}
+.nav{gap:clamp(22px,2.55vw,46px);font-size:16px}
+.nav a{color:#212222;font-weight:500}
+.nav a:hover{box-shadow:0 2px #ED6C05}
+.phero{position:relative;isolation:isolate;padding-top:52px;padding-bottom:clamp(150px,17vw,250px)}
+.phero:before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:linear-gradient(120deg,#f1f5fa 0%,#d9e5f3 48%,#C2D5EC 100%)}
+.phero:after{content:"";position:absolute;z-index:-1;right:calc(50% - 50vw);top:0;bottom:0;width:min(46vw,620px);background:url(assets/motif.svg) left top/cover no-repeat;opacity:.45;pointer-events:none}
+.phero h1{font-size:clamp(38px,4.9vw,76px);line-height:1.18;font-weight:700;letter-spacing:-.045em}
+.phero .lead{font-weight:400;color:#34414e;max-width:640px}
+.pband{position:relative;margin-top:calc(-1 * clamp(120px,14vw,210px))}
+.pband img{border-radius:4px 90px 4px 4px}
+.pband img{border-bottom:10px solid #ED6C05}
+.art h2,.relwrap h2{font-weight:700;letter-spacing:-.03em}
+.card.rel{border-radius:4px 48px 4px 4px;transition:background .2s}
+.card.rel:hover{background:#C2D5EC}
+.btn.orange,.btn.dark,.btn.line{font-weight:600}
+.foot{padding-top:0}
+.foot:before{content:"";display:block;height:8px;margin-bottom:64px;background:linear-gradient(45deg,#ED6C05 9%,#C2D5EC 91%)}
+.foot .tagline{color:#C2D5EC;font-weight:500}
+.foot p{font-size:14px;line-height:1.7}
+@media (max-width:900px){.top .bar{min-height:72px;flex-wrap:nowrap}.top .btn.orange{display:none}.logo img{height:27px}.nav{display:none}}
+@media (max-width:420px){.top .lang{padding:8px 7px;min-width:38px}}
+@media (max-width:720px){.pband img{border-radius:4px 48px 4px 4px;aspect-ratio:16/10}.foot:before{margin-bottom:44px}.phero:after{width:70vw;opacity:.3}}
