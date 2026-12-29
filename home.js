@@ -102,6 +102,21 @@
     });
   });
 
+  const notifyLink=$('#notifyLink');
+  if(notifyLink){
+    const base={href:notifyLink.href,msg:$('#notifyMe').textContent,reply:$('#notifyUs').textContent,i:'0'};
+    const options=$$('.notify-options button');
+    options.forEach(button=>button.addEventListener('click',()=>{
+      const on=button.getAttribute('aria-pressed')!=='true';
+      options.forEach(b=>b.setAttribute('aria-pressed',String(on&&b===button)));
+      const v=on?button.dataset:base;
+      notifyLink.href=v.href;
+      $('#notifyMe').textContent=v.msg;
+      $('#notifyUs').textContent=v.reply;
+      $$('.notify-qr').forEach(q=>q.classList.toggle('active',q.dataset.i===v.i));
+    }));
+  }
+
   const mapDialog=$('#mapDialog');
   function openDialog(dialog){
     dialog.showModal();
