@@ -449,9 +449,10 @@ html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3,html:lang(zh) h1,html:lang(zh
 .notify-options{display:flex;flex-wrap:wrap;gap:10px}.notify-options button{min-height:48px;padding:10px 20px;border-radius:99px;background:var(--white);color:var(--ink);font-size:16px;font-weight:550;transition:background .2s,color .2s}
 .notify-options button:hover{background:#f3f7fc}.notify-options button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
 .notify-go{display:flex;align-items:center;gap:26px;margin-top:30px}.notify-note{margin-top:14px;font-size:15px;line-height:1.65}
-.notify-codes{flex:none;width:207px;text-align:center;font-size:14px}.notify-qr{display:none;width:207px;height:207px;border-radius:14px}.notify-qr.active{display:block}.notify-codes p{margin-top:8px}
+.notify-codes{flex:none;width:207px;text-align:center;font-size:14px}.notify-qr{display:none;width:207px;height:207px;border-radius:14px}.notify-qr.active{display:block}
 .notify-chat{display:flex;flex-direction:column;gap:12px;width:100%;max-width:430px;justify-self:center;background:var(--white);border-radius:28px;padding:20px 20px 16px}
 .notify-top{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid #e1e5ea;font-size:18px}.notify-top img{width:44px;height:44px;border-radius:50%}
 .notify-chat p{max-width:84%;padding:11px 16px;border-radius:18px;font-size:16px;line-height:1.6}.notify-chat .me{align-self:flex-end;background:var(--orange);color:var(--ink);border-bottom-right-radius:5px}.notify-chat .us{align-self:flex-start;background:var(--gray);border-bottom-left-radius:5px}.notify-chat small{align-self:center;color:var(--muted);font-size:13px;margin-top:4px}
-@media(max-width:820px){.notify-grid{grid-template-columns:1fr;gap:40px}.notify-codes{display:none}}
+.on-desk,.notify.desk .on-phone,.notify.desk .btn,.notify.phone .notify-codes{display:none}.notify.desk .on-desk{display:inline}.notify.desk .notify-note{margin-top:0;font-size:17px;max-width:300px}
+@media(max-width:820px){.notify-grid{grid-template-columns:1fr;gap:40px}.notify:not(.desk) .notify-codes{display:none}}
 @media(max-width:540px){.notify-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}.notify-options button{font-size:15px;padding:8px 6px}.notify-go .btn{width:100%}.notify-go>div:last-child{width:100%}}

@@ -104,6 +104,9 @@
 
   const notifyLink=$('#notifyLink');
   if(notifyLink){
+    // ลิงก์ oaMessage บนคอมไปหน้าแรกของ LINE จึงให้คอมใช้ QR
+    const phone=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+    $('#notify').classList.add(phone?'phone':'desk');
     const base={href:notifyLink.href,msg:$('#notifyMe').textContent,reply:$('#notifyUs').textContent,i:'0'};
     const options=$$('.notify-options button');
     options.forEach(button=>button.addEventListener('click',()=>{
