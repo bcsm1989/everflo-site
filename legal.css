@@ -1,0 +1,17 @@
+/* หน้าเงื่อนไข ความเป็นส่วนตัว และขอลบบัญชี */
+main .container{max-width:884px;margin:0 auto;padding:0 32px}
+.prose{padding:56px 0 96px;font-size:17px;line-height:1.8;color:#454749;overflow-wrap:anywhere}
+.prose h1{font-size:clamp(28px,3.6vw,44px);line-height:1.35;letter-spacing:-.02em;font-weight:700;white-space:normal;margin:0 0 24px;padding:0}
+.prose h2{font-size:clamp(21px,2.2vw,27px);line-height:1.45;letter-spacing:-.01em;font-weight:700;white-space:normal;color:#212222;margin:44px 0 12px;scroll-margin-top:110px}
+.prose h3{font-size:19px;color:#212222;margin:28px 0 10px}
+.prose p{margin:14px 0}.prose li{margin:10px 0}.prose ul,.prose ol{padding-left:26px}
+.prose strong,.prose th{color:#212222;font-weight:600}
+.prose .sub{margin:14px 0;padding-left:26px;font-size:inherit;color:inherit;font-weight:400}
+.prose a{color:#212222;text-decoration-color:#ED6C05;text-decoration-thickness:2px;text-underline-offset:4px}
+.prose .note{background:#E9EAEE;border-left:4px solid #ED6C05;padding:16px 20px;color:#212222;margin:0 0 32px}
+.prose .tbl{overflow-x:auto;border:1px solid #D9DBE0;border-radius:4px 28px 4px 4px;margin:22px 0}
+.prose table{width:100%;border-collapse:collapse;font-size:16px;overflow-wrap:normal}
+.prose :is(td,th){text-align:left;vertical-align:top;padding:14px 18px;border-bottom:1px solid #D9DBE0;min-width:130px}
+.prose tr:last-child td{border-bottom:0}.prose th{background:#E9EAEE}
+.prose .legal-contact{margin-top:44px;padding-top:24px;border-top:1px solid #D9DBE0;font-size:15px}
+@media(max-width:720px){main .container{padding:0 20px}.prose{padding:36px 0 64px;font-size:16px}}
