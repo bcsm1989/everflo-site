@@ -1,0 +1,10 @@
+/* ฟอร์มเปิดสถานี ใช้ร่วมกับ fleet.css */
+.os .os-photo{display:block;width:calc(100% + 80px);max-width:none;margin:auto -40px 0;padding-top:32px;object-fit:cover}
+.os .os-two{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+.os .os-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.os .os-priv{margin-top:24px}.os .nav{border:0;padding-top:0;margin-top:20px}.os .nav .button{min-width:220px}
+.os .small-note a{display:inline-flex;align-items:center;min-height:46px}
+.os .opts{grid-template-columns:1fr 1fr!important}
+@media(max-width:1100px){.os .os-photo{width:calc(100% + 56px);margin-inline:-28px}}
+@media(max-width:860px){.os .os-photo{display:none}}
+@media(max-width:560px){.os .os-two{grid-template-columns:1fr}.os .nav .button{width:100%}}
