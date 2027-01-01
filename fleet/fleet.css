@@ -18,7 +18,7 @@
 .fs .illustration{margin:auto -40px 0;padding-top:26px;pointer-events:none}
 .fs .illustration>svg{display:block;width:100%;height:auto}
 .fs-main{min-width:0;padding:44px 54px 38px}
-.fs-progress{display:flex;align-items:center;gap:18px;margin-bottom:24px;color:#59616A;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}
+.fs-progress{display:flex;align-items:center;gap:18px;margin-bottom:24px;color:#59616A;font-size:14px;font-weight:500}
 .fs-progress div{flex:1;display:flex;gap:6px}
 .fs-progress i{flex:1;height:5px;border-radius:3px;background:#E9EAEE;transition:background .2s}
 .fs-progress i.on{background:#ED6C05}
